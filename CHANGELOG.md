@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.1.1] - 23-12-2026
+
+### Security
+
+- Updated the Keycloak base image from `26.8.2` to `26.8.4`.
+
 ## [1.1.0] - 21-11-2026
 
 ### Changed
