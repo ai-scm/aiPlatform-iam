@@ -11,7 +11,7 @@
 
 # Creamos la imagen base que vamos a buildear
 
-ARG KEYCLOAK_VERSION=26.8.2
+ARG KEYCLOAK_VERSION=26.8.4
 FROM quay.io/keycloak/keycloak:${KEYCLOAK_VERSION} as builder
 
 # Activar health y metricas de ayuda
